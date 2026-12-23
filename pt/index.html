@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt">
+<!--timestamp=1798048652-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap" rel="stylesheet">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1473157258033791"
+          crossorigin="anonymous"></script>
+  
+  <title>
+    Apache Cassandra 6.0 já está disponível?
+  </title>
+  <link rel="icon" href="https://released.info/assets/img/technologies/cassandra/cassandra.ico" type="image/svg+xml">
+  <meta name="description" content="Apache Cassandra 6.0 já está disponível?">
+  <meta name="keywords" content="apache, cassandra, release, date, when, nosql">
+  <meta name="robots" content="index, follow">
+
+  
+  <link rel="canonical" href="https://is.cassandra.released.info/pt/">
+  
+  <link rel="alternate" hreflang="en" href="https://is.cassandra.released.info/">
+  
+  <link rel="alternate" hreflang="es" href="https://is.cassandra.released.info/es/">
+  
+  <link rel="alternate" hreflang="pt" href="https://is.cassandra.released.info/pt/">
+  
+  <link rel="alternate" hreflang="de" href="https://is.cassandra.released.info/de/">
+  
+  <link rel="alternate" hreflang="fr" href="https://is.cassandra.released.info/fr/">
+  
+  <link rel="alternate" hreflang="it" href="https://is.cassandra.released.info/it/">
+  
+  <link rel="alternate" hreflang="pl" href="https://is.cassandra.released.info/pl/">
+  
+  <link rel="alternate" hreflang="nb" href="https://is.cassandra.released.info/no/">
+  
+  <link rel="alternate" hreflang="sv" href="https://is.cassandra.released.info/sv/">
+  
+  <link rel="alternate" hreflang="fi" href="https://is.cassandra.released.info/fi/">
+  
+  <link rel="alternate" hreflang="ru" href="https://is.cassandra.released.info/ru/">
+  
+  <link rel="alternate" hreflang="nl" href="https://is.cassandra.released.info/nl/">
+  
+  <link rel="alternate" hreflang="uk" href="https://is.cassandra.released.info/uk/">
+  
+  <link rel="alternate" hreflang="tr" href="https://is.cassandra.released.info/tr/">
+  
+  <link rel="alternate" hreflang="ja" href="https://is.cassandra.released.info/ja/">
+  
+  <link rel="alternate" hreflang="zh-Hans" href="https://is.cassandra.released.info/zh/">
+  
+  <link rel="alternate" hreflang="ko" href="https://is.cassandra.released.info/ko/">
+  
+  <link rel="alternate" hreflang="id" href="https://is.cassandra.released.info/id/">
+  
+  <link rel="alternate" hreflang="vi" href="https://is.cassandra.released.info/vi/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://is.cassandra.released.info/">
+  
+
+  <!-- facebook -->
+  <meta property="og:url" content="https://is.cassandra.released.info/pt/" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Apache Cassandra 6.0 já está disponível?" />
+  <meta property="og:description" content="Apache Cassandra 6.0 ainda não está disponível. Continuamos à espera! #released.info" />
+  <meta property="og:image" content="https://released.info/assets/img/technologies/cassandra/cassandra-logo.png" />
+
+  <!-- twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="ReleasedInfo" />
+  <meta name="twitter:title" content="Apache Cassandra 6.0 já está disponível?" />
+  <meta name="twitter:description" content="Apache Cassandra 6.0 ainda não está disponível. Continuamos à espera! #released.info" />
+  <meta name="twitter:image" content="https://released.info/assets/img/technologies/cassandra/cassandra-logo.png" />
+
+  <meta name="url" content="https://is.cassandra.released.info/pt/" />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBTV53QWXQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WBTV53QWXQ');
+  </script>
+</head>
+
+<body>
+
+  <input id="released-days" type="hidden" value="-1" />
+
+  <details class="language-menu">
+    <summary aria-label="Idioma: Português"><i class="bi bi-globe"></i> <span>Português</span></summary>
+    <div class="language-menu-items">
+      
+      <a href="/" lang="en" hreflang="en">English</a>
+      
+      <a href="/es/" lang="es" hreflang="es">Español</a>
+      
+      <a href="/pt/" lang="pt" hreflang="pt"
+         aria-current="true">Português</a>
+      
+      <a href="/de/" lang="de" hreflang="de">Deutsch</a>
+      
+      <a href="/fr/" lang="fr" hreflang="fr">Français</a>
+      
+      <a href="/it/" lang="it" hreflang="it">Italiano</a>
+      
+      <a href="/pl/" lang="pl" hreflang="pl">Polski</a>
+      
+      <a href="/no/" lang="nb" hreflang="nb">Norsk</a>
+      
+      <a href="/sv/" lang="sv" hreflang="sv">Svenska</a>
+      
+      <a href="/fi/" lang="fi" hreflang="fi">Suomi</a>
+      
+      <a href="/ru/" lang="ru" hreflang="ru">Русский</a>
+      
+      <a href="/nl/" lang="nl" hreflang="nl">Nederlands</a>
+      
+      <a href="/uk/" lang="uk" hreflang="uk">Українська</a>
+      
+      <a href="/tr/" lang="tr" hreflang="tr">Türkçe</a>
+      
+      <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+      
+      <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      
+      <a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+      
+      <a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      
+      <a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
+      
+    </div>
+  </details>
+
+  <main role="main">
+    <a href="https://released.info/pt/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
+
+    <section class="released-info">
+      <div class="container-lg">
+        <ul class="social-links">
+          <li>
+            <a class="share-linkedin" target="_blank">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-facebook" target="_blank">
+              <i class="bi bi-facebook"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-twitter" target="_blank">
+              <i class="bi bi-twitter"></i>
+            </a>
+          </li>
+        </ul>
+        <h2>
+          Apache Cassandra 6.0 já está disponível?
+        </h2>
+        <div class="row">
+          <div class="col-lg-8">
+
+            <div id="logo">
+              <span role="img" aria-label="Logótipo de Apache Cassandra"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/cassandra-logo.png&#39;);">
+              </span>
+            </div>
+
+            <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
+
+            
+            
+            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
+            <span>
+              <div class="white-box" id="not-yet">Ainda não</div>
+            </span>
+            
+
+            <!-- END -->
+
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <h3 id="highlightTextDescription1">
+              Apache Cassandra 6.0 ainda <span class="btn-primary">não tem data de lançamento anunciada</span>
+            </h3>
+          </div>
+          <div class="col-lg-8">
+            <h4 id="highlightTextDescription2">
+              Apache Cassandra 5.0 está disponível desde <span class="btn-primary">5 de setembro de 2024</span>
+            </h4>
+          </div>
+        </div>
+        <div class="text-center">
+          <a class="share-twitter" target="_blank">
+            <i class="bi bi-twitter"></i>
+            Partilhar no Twitter
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container-lg">
+        <h2>
+          Conheça Apache Cassandra 6.0
+        </h2>
+        <div class="row mb-5">
+          <div class="col-md-5">
+
+            <ul>
+              <li>
+                Protocolo de consenso Accord
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                Transações ACID de uso geral
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                BEGIN TRANSACTION em várias partições
+              </li>
+            </ul>
+
+          </div>
+          <div class="col-md-5">
+            <ul>
+              <li>
+                Metadados de cluster transacionais (CEP-21)
+              </li>
+            </ul>
+            <ul>
+              <li>
+                Reparação automatizada (CEP-37)
+              </li>
+            </ul>
+            <ul>
+              <li>
+                JDK 21 com ZGC geracional por predefinição
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center">
+          <a target="_blank" href="https://github.com/apache/cassandra/blob/cassandra-6.0/NEWS.txt" class="btn btn-primary btn-lg">Ler mais</a>
+        </div>
+      </div>
+      <div class="logo-container">
+        <span role="img" aria-label="Logótipo de Apache Cassandra"
+          style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/cassandra-logo2.png&#39;);">
+        </span>
+      </div>
+    </section>
+
+    <section class="posts-section">
+      <div class="container-lg">
+        <h2>
+          Leia tudo sobre Apache Cassandra
+        </h2>
+        <div class="row">
+
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Livro: Cassandra: The Definitive Guide"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/book-Cassandra-The-Definitive-Guide.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/B0899R3FLD?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=ea10416fe4d9dff12050c7a279e10d13&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Cassandra: The Definitive Guide
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Livro: Learning Apache Cassandra"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/book-Learning-Apache-Cassandra.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1783989203?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=17f6101e59f60bb410b7b70a1e2ac29b&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Learning Apache Cassandra
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Livro: Mastering Apache Cassandra"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/book-Mastering-Apache-Cassandra.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/1784392618?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=07f9c6be476d92dffcc21908c995b992&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Mastering Apache Cassandra
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Livro: Expert Apache Cassandra Administration"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/book-Expert-Apache-Cassandra-Administration.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/B0782MTQNL?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=d266e1d1178accdf4b6931b101fd832e&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Expert Apache Cassandra Administration
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Livro: Apache Cassandra Essentials"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/book-Apache-Cassandra-Essentials.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/B0171UHJH8?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=8c6f15240643755e25a454ef70e4bb03&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Apache Cassandra Essentials
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Livro: Apache Cassandra"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/cassandra/book-Apache-Cassandra-Third-Edition.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/dp/B07CYF13L7?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=23892193a1069aa6dd6c1d33ee626b2c&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Apache Cassandra
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+
+        </div>
+
+        <div class="newsletter">
+          <div class="mail">
+    <h2>Newsletter</h2>
+    <!-- Begin Mailchimp Signup Form -->
+    <div id="mc_embed_signup">
+      <form
+        action="https://released.us6.list-manage.com/subscribe/post?u=0428faa28beab3ea9ff42ad78&amp;id=9cb5e584d5"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate"
+        target="_blank" novalidate>
+        <div id="mc_embed_signup_scroll">
+          <label for="mce-EMAIL">Não perca nenhum lançamento, subscreva a newsletter (sem spam, prometemos)</label>
+          <div id="input-container">
+            <input type="email" value="" name="EMAIL" class="email form-control" id="mce-EMAIL"
+              placeholder="O seu e-mail" required>
+            <input type="submit" value="Subscrever" name="subscribe" id="mc-embedded-subscribe" disabled
+              class="button btn btn-warning">
+          </div>
+          <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+          <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text"
+              name="b_0428faa28beab3ea9ff42ad78_9cb5e584d5" tabindex="-1" value=""></div>
+        </div>
+      </form>
+    </div>
+    <!--End mc_embed_signup-->
+  </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-section" data-read-more="Ler mais">
+      <div class="container-lg">
+        <div>
+    <h1>Versão</h1>
+    Pode verificar a versão do Cassandra que está a utilizar executando o comando
+    <pre>cqlsh -v</pre> na linha de comandos. Será apresentada a versão do Cassandra que está em execução.
+    <h1>Sobre o Apache Cassandra</h1>
+    O Cassandra é uma base de dados NoSQL desenvolvida pela Apache Software Foundation e escrita quase inteiramente em Java.
+    O Twitter é um utilizador muito notável deste software de base de dados. Foi lançado pela primeira vez em 2008
+    e, desde então, evoluiu até se tornar no que é hoje.<br />
+    <div id="hidden-about">
+        <br />
+        O Cassandra pertence à família das bases de dados NoSQL. Uma base de dados NoSQL tem vantagens e diferenças muito
+        específicas em relação ao modelo habitual dos sistemas de gestão de bases de dados relacionais, consultados sobretudo em SQL.
+        Por exemplo, quando uma base de dados não é relacional, é possível incluir nela dados de tipos desconhecidos.
+        Com uma base de dados relacional SQL, é imperativo definir e delinear uma estrutura de dados antes de introduzir novos registos.
+        O Cassandra não tem estas limitações e é, por sua vez, extremamente rápido e eficiente a obter
+        dados, por razões que desenvolveremos mais abaixo.<br />
+        <br />
+        O Cassandra é uma base de dados utilizada para armazenar grandes quantidades de dados, que muitas vezes são semiestruturados ou
+        não têm qualquer estrutura.
+        Este software de base de dados é muito conhecido por ser mantido com 4 nós independentes, todos com a mesma cópia
+        dos dados e as mesmas capacidades de consulta.
+        Isto significa que, se o nó principal falhar, existem outras cópias de segurança que permitem que os dados continuem disponíveis,
+        a ser processados e recebidos sem tempo de inatividade. Por isso, o Cassandra é utilizado por grandes empresas tecnológicas
+        ou por pequenas empresas e particulares que precisam de armazenar os seus dados com a certeza de que nunca se perderão.<br />
+        <br />
+        Vale a pena destacar algumas características do Cassandra. Por exemplo, o Cassandra é escalável não só verticalmente,
+        ou seja, consegue armazenar enormes volumes de dados recolhidos com uma frequência extremamente elevada (minutos ou até
+        segundos),
+        mas também horizontalmente, algo com que todo o software de base de dados baseado em SQL tem muitas dificuldades.
+        Isto significa que, se um utilizador do Cassandra guardar a hora a que um gelado foi vendido e o respetivo sabor,
+        mas mais tarde decidir que também quer saber o preço, pode fazê-lo de forma extremamente simples com o Cassandra,
+        sem ter de migrar toda a base de dados para uma nova estrutura, como acontece com os modelos relacionais
+        SQL.<br />
+        <h3>Lançamentos</h3>
+        O Cassandra está atualmente na versão estável 5.0.9, lançada a 7 de agosto de 2026. A versão 6.0 está a caminho, sob a forma de versões alfa trimestrais (6.0-alpha2 desde 7 de agosto de 2026), sem data de disponibilidade geral (GA) anunciada; traz transações ACID de uso geral (Accord), reparação automatizada e metadados de cluster transacionais.
+    </div>
+</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <footer class="footer-dark">
+    <div class="container-lg">
+    <ul class="social-links">
+      <li>
+        <a href="https://www.facebook.com/Releasedinfo-102741385375480/" rel="nofollow noopener">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/ReleasedInfo" rel="nofollow noopener">
+          <i class="bi bi-twitter"></i>
+        </a>
+      </li>
+    </ul>
+    <ul>
+      <li class="highlight">
+        <a href="https://released.info/pt/index.html">
+          <i class="bi bi-clock"></i> released.info
+        </a>
+      </li>
+      <li>
+        <a href="https://blog.released.info/pt/">Blog</a>
+      </li>
+      <li>
+        <a href="https://released.info/pt/terms.html">Termos de utilização</a>
+      </li>
+      <li>
+        <a href="https://released.info/pt/mission.html">Missão</a>
+      </li>
+      <li>
+        <a href="https://released.info/pt/privacy.html">Política de privacidade</a>
+      </li>
+      <li>
+        <a href="https://released.info/pt/faq.html">Perguntas frequentes</a>
+      </li>
+      <li>
+        <a href="https://released.info/pt/contact.html">Contacto</a>
+      </li>
+    </ul>
+  </div>
+  </footer>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <script src="https://released.info/assets/js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="https://released.info/assets/js/vendor/jquery.confetti.js"></script>
+  <script src="https://released.info/assets/js/vendor/odometer.min.js"></script>
+  <script src="https://released.info/assets/js/shared.js"></script>
+  <script src="https://released.info/assets/js/technology.js"></script>
+</body>
+
+</html>
